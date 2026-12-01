@@ -1,0 +1,24 @@
+# Python environment and caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Databases: they hold registered users' names, phone numbers and passwords.
+# Run setup_databases.py to create empty ones.
+*.db
+
+# Photos of registered people's faces, and the face-recognition models
+# trained on them. Created on your own machine by "Create Face Data" /
+# "Train Face Data" in the app.
+facesData/
+trainingdata*.yml
+
+# Real-vs-fake face dataset (download separately; see README)
+training_set/
+test_set/
+1/
+2/
+
+# OS
+.DS_Store
