@@ -1,5 +1,7 @@
 # Fake Face Detection and Person Identification
 
+*B.E. group project.*
+
 A Python desktop app with two tools:
 
 1. **Real vs. fake face detection:** upload a face photo and a CNN (a type of neural network for images) predicts whether it is a real photo or an edited/fake one.
